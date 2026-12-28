@@ -1,0 +1,13 @@
+# Compiled class files
+build/
+classes/
+*.class
+
+# Tomcat logs and temp (just in case)
+logs/
+temp/
+work/
+
+# Ignore OS metadata
+.DS_Store
+Thumbs.db
